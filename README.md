@@ -1,0 +1,2 @@
+# Miinaharava
+Yliopiston kurssin työ
